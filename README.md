@@ -1,72 +1,84 @@
-![ASCII portrait of Yusof Shahilan standing with arms outstretched. @Ucopper441 — Go easy on the early commits. I’m learning in public.](assets/profile.svg)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=Ucopper441&theme=aurora&style=aura" alt="Ucopper441 Profile Hero" width="100%" />
+</p>
 
 ## The city I built this year
 
-[![Contribution city. 144 contributions over 37 active days.](assets/city.svg)](https://github.com/Ucopper441#js-contribution-activity)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=Ucopper441&theme=aurora&style=aura" alt="Contribution City" width="100%" />
+  <br />
+  <sub>Every building is a day; taller means more contributions.</sub>
+</p>
 
-Each tile represents one day. Taller buildings show days with more contributions.
+## Population
 
-## GitHub at a glance
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=Ucopper441&theme=aurora&style=aura" alt="Profile Signal Stats" width="100%" />
+</p>
 
-![Public GitHub stats. 1 stars, 144 contributions in the calendar snapshot, 20 public repositories, and 8 followers.](assets/signal.svg)
+## Production palette
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=Ucopper441&theme=aurora&style=aura" alt="Language Stack" width="100%" />
+  <br />
+  <sub>TypeScript · JavaScript · C++ · Python · Astro · React · Flutter · Tailwind CSS · PostgreSQL · Supabase — tools chosen for the work, not the trend</sub>
+</p>
 
 ## Landmarks
 
+`PROJECTS.LIST` · `./projects.sh --all`
+
 <table>
-<tr>
-<td width="50%"><a href="https://www.masjidalquddus.my/ms/"><img src="assets/masjid.svg" alt="Masjid Al-Quddus · Freelance. Mosque system built for Masjid Al-Quddus. Visit mosque website →" width="460"></a></td>
-<td width="50%"><a href="https://shahpini.vercel.app"><img src="assets/shahpini.svg" alt="Shahpini · Freelance. Browse Perniagaan Shahpini’s past work and make an enquiry. Visit landing page →" width="460"></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Ucopper441/Studytt"><img src="assets/studytt.svg" alt="Studytt · Education. Study discussion platform for students across Malaysia. View on GitHub →" width="460"></a></td>
-<td><img src="assets/mosqscape.svg" alt="Mosqscape · Terengganu. Find nearby mosques and discover attractions around Terengganu. Private repository" width="460"></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>● masjid-al-quddus</code> &nbsp; <code>Freelance</code></p>
+      <h3>Masjid Al-Quddus</h3>
+      <p>Web management and community information system built for Masjid Al-Quddus.</p>
+      <p><code>web-app</code> · <code>system</code> · <code>community</code></p>
+      <!-- Replace # with your Masjid Al-Quddus live URL -->
+      <p><a href="#">Visit the mosque website ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>● shahpini</code> &nbsp; <code>Freelance</code></p>
+      <h3>Shahpini</h3>
+      <p>Corporate landing page for Perniagaan Shahpini where prospective clients browse past construction work and submit project enquiries.</p>
+      <p><code>astro</code> · <code>tailwind</code> · <code>formspree</code></p>
+      <!-- Replace the second # with your Shahpini repo URL if public -->
+      <p><a href="https://shahpini.com">Visit the website ↗</a> · <a href="#">View code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>● studytt</code> &nbsp; <code>Education</code></p>
+      <h3>Studytt</h3>
+      <p>Collaborative study discussion platform built for students across Malaysia.</p>
+      <p><code>education</code> · <code>platform</code> · <code>fullstack</code></p>
+      <!-- Verify exact repo slug if different -->
+      <p><a href="https://github.com/Ucopper441/Studytt">View on GitHub ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>● mosqscape</code> &nbsp; <code>Terengganu</code></p>
+      <h3>Mosqscape</h3>
+      <p>Location-based guide to find nearby mosques and discover local attractions across Terengganu.</p>
+      <p><code>maps</code> · <code>discovery</code> · <code>terengganu</code></p>
+      <p><em>Private repository</em></p>
+    </td>
+  </tr>
 </table>
-
-[Shahpini source code](https://github.com/Ucopper441/Shahpini)
-
-## My toolbox
-
-![Primary languages by public repository. HTML 30%, Unclassified 25%, Astro 15%, CSS 15%, Python 5%, TypeScript 5%, JavaScript 5%.](assets/stack.svg)
-
-<details>
-<summary>Tools and platforms</summary>
-
-| What I’m working with | Tools |
-| --- | --- |
-| Web | HTML5 · CSS3 · JavaScript · Tailwind CSS · PHP |
-| Mobile | Kotlin · Java · Dart |
-| Systems & scripting | C++ · Go · Python |
-| Cloud & data | Google Cloud · Firebase · Supabase · Vercel · MySQL · PostgreSQL |
-| Design & planning | Figma · Canva · Notion |
-| Developer tools & hardware | Git · GitHub · Docker · Arduino |
-
-</details>
-
-<details>
-<summary>More GitHub stats and trophies</summary>
-
-![Yusof’s GitHub stats](https://github-readme-stats.shion.dev/api?username=Ucopper441&theme=gotham&hide_border=true&include_all_commits=true&count_private=true)
-
-
-![Yusof’s GitHub trophies](https://github-profile-trophy.vercel.app/?username=Ucopper441&theme=nightowl&no-frame=true&margin-w=4)
-
-![Repositories Yusof has contributed to](https://github-contributor-stats.vercel.app/api?username=Ucopper441&limit=5&theme=nightowl&combine_all_yearly_contributions=true)
-
-</details>
-
-<details>
-<summary>💬 Open a dev quote</summary>
-
-![Random developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</details>
 
 ## Visit
 
 <p align="center">
-<a href="https://github.com/Ucopper441"><img src="assets/visit-0.svg" width="220" alt="GitHub — @Ucopper441"></a>
-<a href="https://instagram.com/Yusof._sh"><img src="assets/visit-1.svg" width="220" alt="Instagram — @Yusof._sh"></a>
-<a href="https://linkedin.com/in/Yusof%20Shahilan"><img src="assets/visit-2.svg" width="220" alt="LinkedIn — Yusof Shahilan"></a>
-<a href="https://tiktok.com/@ucopper"><img src="assets/visit-3.svg" width="220" alt="TikTok — @ucopper"></a>
+  <a href="https://github.com/Ucopper441">
+    <img src="https://img.shields.io/badge/GitHub-@Ucopper441-0d2b2a?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="GitHub @Ucopper441" />
+  </a>
+  &nbsp;
+  <!-- Replace with your portfolio or company URL (e.g., Clementine Tech / portfolio domain) -->
+  <a href="https://github.com/Ucopper441?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-Repositories-0d2b2a?style=for-the-badge&logo=vercel&logoColor=2dd4bf" alt="Repositories" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ucopper441">GitHub</a> · <a href="https://github.com/Ucopper441?tab=repositories">Repositories</a>
 </p>
