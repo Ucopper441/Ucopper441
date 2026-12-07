@@ -2,66 +2,35 @@
 
 ## The city I built this year
 
-![GitHub contribution skyline for Yusof Shahilan](assets/city.svg)
+[![Contribution city. 144 contributions over 37 active days.](assets/city.svg)](https://github.com/Ucopper441#js-contribution-activity)
 
-Each tile represents one day. Taller buildings mark days with more contributions. [View my current activity](https://github.com/Ucopper441#js-contribution-activity)
+Each tile represents one day. Taller buildings show days with more contributions.
+
+## GitHub at a glance
+
+![Public GitHub stats. 1 stars, 144 contributions in the calendar snapshot, 20 public repositories, and 8 followers.](assets/signal.svg)
 
 ## Landmarks
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### Masjid Al-Quddus
-
-`Freelance`
-
-I built a system for Masjid Al-Quddus.
-
-[Visit the mosque website ↗](https://www.masjidalquddus.my/ms/)
-
-</td>
-<td width="50%" valign="top">
-
-### Shahpini
-
-`Freelance`
-
-I built a landing page for Perniagaan Shahpini where prospective clients can browse past work and make an enquiry.
-
-[Visit the website ↗](https://shahpini.vercel.app) · [View code](https://github.com/Ucopper441/Shahpini)
-
-</td>
+<td width="50%"><a href="https://www.masjidalquddus.my/ms/"><img src="assets/masjid.svg" alt="Masjid Al-Quddus · Freelance. Mosque system built for Masjid Al-Quddus. Visit mosque website →" width="460"></a></td>
+<td width="50%"><a href="https://shahpini.vercel.app"><img src="assets/shahpini.svg" alt="Shahpini · Freelance. Browse Perniagaan Shahpini’s past work and make an enquiry. Visit landing page →" width="460"></a></td>
 </tr>
 <tr>
-<td valign="top">
-
-### Studytt
-
-`Education`
-
-A study discussion platform for students across Malaysia.
-
-[View on GitHub ↗](https://github.com/Ucopper441/Studytt)
-
-</td>
-<td valign="top">
-
-### Mosqscape
-
-`Terengganu`
-
-Find nearby mosques and discover local attractions across Terengganu.
-
-*Private repository*
-
-</td>
+<td><a href="https://github.com/Ucopper441/Studytt"><img src="assets/studytt.svg" alt="Studytt · Education. Study discussion platform for students across Malaysia. View on GitHub →" width="460"></a></td>
+<td><img src="assets/mosqscape.svg" alt="Mosqscape · Terengganu. Find nearby mosques and discover attractions around Terengganu. Private repository" width="460"></td>
 </tr>
 </table>
 
+[Shahpini source code](https://github.com/Ucopper441/Shahpini)
+
 ## My toolbox
 
-![Languages in Yusof’s repositories](https://github-readme-stats.shion.dev/api/top-langs/?username=Ucopper441&theme=gotham&hide_border=true&layout=normal)
+![Primary languages by public repository. HTML 30%, Unclassified 25%, Astro 15%, CSS 15%, Python 5%, TypeScript 5%, JavaScript 5%.](assets/stack.svg)
+
+<details>
+<summary>Tools and platforms</summary>
 
 | What I’m working with | Tools |
 | --- | --- |
@@ -71,6 +40,8 @@ Find nearby mosques and discover local attractions across Terengganu.
 | Cloud & data | Google Cloud · Firebase · Supabase · Vercel · MySQL · PostgreSQL |
 | Design & planning | Figma · Canva · Notion |
 | Developer tools & hardware | Git · GitHub · Docker · Arduino |
+
+</details>
 
 <details>
 <summary>More GitHub stats and trophies</summary>
@@ -91,8 +62,11 @@ Find nearby mosques and discover local attractions across Terengganu.
 
 </details>
 
-## Find me
+## Visit
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/Yusof._sh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://linkedin.com/in/Yusof%20Shahilan)
-[![TikTok](https://img.shields.io/badge/TikTok-161B22?logo=tiktok&logoColor=white)](https://tiktok.com/@ucopper)
+<p align="center">
+<a href="https://github.com/Ucopper441"><img src="assets/visit-0.svg" width="220" alt="GitHub — @Ucopper441"></a>
+<a href="https://instagram.com/Yusof._sh"><img src="assets/visit-1.svg" width="220" alt="Instagram — @Yusof._sh"></a>
+<a href="https://linkedin.com/in/Yusof%20Shahilan"><img src="assets/visit-2.svg" width="220" alt="LinkedIn — Yusof Shahilan"></a>
+<a href="https://tiktok.com/@ucopper"><img src="assets/visit-3.svg" width="220" alt="TikTok — @ucopper"></a>
+</p>
