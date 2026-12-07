@@ -60,12 +60,7 @@ Each tile represents one day. Taller buildings show days with more contributions
 </details>
 
 <details>
-<summary>💬 Open a dev quote</summary>
-<br />
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&bg_color=07131a&title_color=2dd4bf&text_color=c9d1d9&border_color=133842" alt="Random developer quote" />
-</p>
 
 </details>
 
