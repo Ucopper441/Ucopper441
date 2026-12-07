@@ -10,7 +10,7 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" colspan="2"><code>📁 C:\Ucopper441\contrib-snake.exe — Contribution activity</code></th>
+<th align="left" colspan="2"><code>📁 ~/activity — Contribution calendar</code></th>
 <th align="right" width="112"><kbd>—</kbd> <kbd>□</kbd> <kbd>×</kbd></th>
 </tr>
 </thead>
@@ -19,16 +19,18 @@
 <td colspan="3">
 
 <p align="center">
-<code>STATUS: OFFLINE</code><br>
-<a href="https://github.com/Ucopper441#js-contribution-activity">View GitHub contribution activity</a>
+<a href="https://github.com/Ucopper441#js-contribution-activity"><img src="assets/contributions.svg" width="960" alt="GitHub contribution calendar. 144 contributions from 07 Dec 2025 through 07 Dec 2026."></a>
 </p>
+<p align="center"><code>STATUS: SNAPSHOT</code> · <a href="https://github.com/Ucopper441#js-contribution-activity">View live activity ↗</a></p>
 
 </td>
 </tr>
 </tbody>
 </table>
 
-<table width="100%">
+<div align="center">
+
+<table align="center">
 <thead>
 <tr>
 <th align="left" colspan="2"><code>📊 system-monitor.sys — GitHub at a glance</code></th>
@@ -40,17 +42,19 @@
 <td colspan="3">
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Ucopper441&amp;bg_color=111116&amp;title_color=ff8c33&amp;text_color=e8e6e3&amp;icon_color=e8751a&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true" alt="Yusof’s GitHub stats" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Ucopper441&amp;bg_color=111116&amp;title_color=ff8c33&amp;text_color=e8e6e3&amp;icon_color=e8751a&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true" width="495" alt="Yusof’s GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ucopper441&amp;background=111116&amp;ring=E8751A&amp;fire=FF8C33&amp;currStreakLabel=FF8C33&amp;sideLabels=E8E6E3&amp;currStreakNum=E8E6E3&amp;sideNums=E8E6E3&amp;dates=A6A6B5&amp;hide_border=true" alt="Yusof’s GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Ucopper441&amp;background=111116&amp;ring=E8751A&amp;fire=FF8C33&amp;currStreakLabel=FF8C33&amp;sideLabels=E8E6E3&amp;currStreakNum=E8E6E3&amp;sideNums=E8E6E3&amp;dates=A6A6B5&amp;hide_border=true" width="495" alt="Yusof’s GitHub streak" />
 </p>
 
 </td>
 </tr>
 </tbody>
 </table>
+
+</div>
 
 <table width="100%">
 <thead>
